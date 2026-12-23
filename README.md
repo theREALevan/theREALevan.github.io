@@ -1,5 +1,7 @@
 # Yiwen (Evan) Zhang
 
+**3D World is temporarily disabled.** The default homepage and its legacy Classic route remain available. `world.html` now redirects to the homepage. The original 3D page and navigation are preserved in commit `e23d426`; the `world/` modules remain intact. The 3D documentation below describes the preserved implementation for future restoration.
+
 An academic homepage with two views of the same research. The default [Classic view](index.html) presents the biography and publication list. The alternate [3D World](world.html) places those publications on a tiny lunar planet, where visitors can drive a rover between research flags, watch floating previews, and open paper details. Both views share the same identity; both pages use the same **Classic / 3D World** switch, with the current view highlighted. [classic.html](classic.html) remains a legacy route to the classic homepage.
 
 ## Run locally
