@@ -3,7 +3,7 @@ export const publications = [
   {
     id: 'mosaichunk', shortTitle: 'MosaiChunk', index: '01', color: '#ee9867', x: 8, z: 5,
     title: 'MosaiChunk: Compositing Spatio-Temporal Memory for Autoregressive Video Generation',
-    category: 'WORLD MODELS', venue: 'arXiv 2026',
+    category: 'WORLD MODELS', venue: 'ICLR 2027',
     description: 'Exploring how spatio-temporal memory can support autoregressive video generation. A research outpost for remembering the worlds we create.',
     authors: 'Yiwen Zhang, Haocheng Xi, Michael Tian-Yue Liu, Alexei A. Efros, Hadar Averbuch-Elor, Qianqian Wang†, Haiwen Feng†',
     media: 'images/mosaichunk.mp4',
